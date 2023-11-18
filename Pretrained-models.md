@@ -20,6 +20,7 @@ git lfs clone https://huggingface.co/WangZeJun/simbert-base-chinese WangZeJun/si
 ```
 
 Alternatively, you can use the following command to get it:
+
 `git clone https://www.modelscope.cn/syq163/WangZeJun.git`
 
 If you encounter any difficulties, please refer to issue [#4](../issues/4) for assistance.
