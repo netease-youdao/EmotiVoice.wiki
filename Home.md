@@ -7,3 +7,5 @@ Welcome to the EmotiVoice wiki!
 * [Hardware and Software Requirements for Running EmotiVoice (In progress)](https://github.com/netease-youdao/EmotiVoice/wiki/Hardware-and-Software-Requirements-for-Running-EmotiVoice)
 
 * [Some-Video-tutorials-(3rd-party)](https://github.com/netease-youdao/EmotiVoice/wiki/Some-Video-tutorials-\(3rd-party\))
+
+* [How to refine the Prompt](https://github.com/netease-youdao/EmotiVoice/wiki/How-to-refine-the-Prompt)
