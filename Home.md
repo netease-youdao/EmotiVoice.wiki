@@ -5,3 +5,5 @@ Welcome to the EmotiVoice wiki!
 * [How to download the pretrained model files](https://github.com/netease-youdao/EmotiVoice/wiki/Pretrained-models)
 
 * [Hardware and Software Requirements for Running EmotiVoice (In progress)](https://github.com/netease-youdao/EmotiVoice/wiki/Hardware-and-Software-Requirements-for-Running-EmotiVoice)
+
+* [Some-Video-tutorials-(3rd-party)](https://github.com/netease-youdao/EmotiVoice/wiki/Some-Video-tutorials-\(3rd-party\))
