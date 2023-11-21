@@ -9,3 +9,5 @@ Welcome to the EmotiVoice wiki!
 * [Some-Video-tutorials-(3rd-party)](https://github.com/netease-youdao/EmotiVoice/wiki/Some-Video-tutorials-\(3rd-party\))
 
 * [How to refine the Prompt](https://github.com/netease-youdao/EmotiVoice/wiki/How-to-refine-the-Prompt)
+
+* [Need Recommendations and contributions of good Voices (In progress)](https://github.com/netease-youdao/EmotiVoice/wiki/Need-Recommendations-and-contributions-of-good-Voices)
