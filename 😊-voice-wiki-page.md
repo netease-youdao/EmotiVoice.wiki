@@ -13,7 +13,7 @@
 | 9017 | John Van Stan | M | Rich, resonant, engaging |
 | 6097 | Phil Benson | M | Smooth, mellow, resonant. |
 | 6671 | Tony Oliva | M | Smooth, charismatic, dynamic |
-| 6670 | Mike Pelton | M | | aaa
+| 6670 | Mike Pelton | M | |
 | 9136 | Helen Taylor | F | |
 | 11697 | Celine Major | F | |
 | 92 | Cori Samuel | F | Lively, expressive, energetic |
