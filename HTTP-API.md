@@ -7,7 +7,7 @@ We would like to express our gratitude to [Zhiyun](https://ai.youdao.com) for th
 
 You can utilize EmotiVoice's 2000+ voices for text-to-speech (TTS) via the EmotiVoice HTTP API, offering improved stability, enhanced speed, and potentially expanded voice options.
 
-Due to server costs, [Zhiyun](https://ai.youdao.com) will offer the EmotiVoice HTTP API at a highly competitive price, approximately one-third of its traditional TTS API cost. Moreover, upon registering a new account, you will receive a ¥50 trial fee, which can be used to make over 12,000 calls to the EmotiVoice HTTP API for free.
+Due to server costs, [Zhiyun](https://ai.youdao.com) will offer the EmotiVoice HTTP API at a highly competitive price, compared to its traditional TTS API cost. Moreover, upon registering a new account, you will receive a ¥50 trial fee, which can be used to make over 10,000 calls to the EmotiVoice HTTP API for free.
 
 
 # Standalone desktop applications on MacOS (and possibily Windows)
