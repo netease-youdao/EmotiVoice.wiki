@@ -11,3 +11,5 @@ Welcome to the EmotiVoice wiki!
 * [How to refine the Prompt](https://github.com/netease-youdao/EmotiVoice/wiki/How-to-refine-the-Prompt)
 
 * [Need Recommendations and contributions of good Voices (In progress)](https://github.com/netease-youdao/EmotiVoice/wiki/Need-Recommendations-and-contributions-of-good-Voices)
+
+* [EmotiVoice HTTP API](https://github.com/netease-youdao/EmotiVoice/wiki/HTTP-API)
