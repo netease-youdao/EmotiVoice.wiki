@@ -17,6 +17,9 @@ People have different preferences for voices. In response to the community's nee
 ### Step-by-Step Training Process:
 
 The best tutorial for Mandarin Chinese is our [DataBaker Recipe](../data/DataBaker), and for English is [LJSpeech Recipe](../data/LJspeech). Below is a summary:
+
+
+
 0. Prepare the training environment; this step is only necessary once.
 
     ```sh
