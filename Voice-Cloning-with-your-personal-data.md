@@ -2,7 +2,7 @@ People have different preferences for voices. In response to the community's nee
 
 ### Precautions Before Starting:
 
-1. At least one Nvidia's GPU card is required for training and voice cloning.
+1. At least one **Nvidia's GPU card** is required for training and voice cloning.
 2. Data for target voice is crucial for voice cloning. The detailed requirements are provided in the next section.
 3. Currently, only Chinese and English are supported, meaning you can use either Chinese data or English data, or both to train your voice, resulting in a model **capable of speaking both languages**.
 4. Although EmotiVoice supports emotional prompts, if you want your voice to convey emotions, your data should already contain emotional elements.
@@ -33,7 +33,7 @@ The best tutorial for Mandarin Chinese is our [DataBaker Recipe](../data/DataBak
     pip install -e .[train]
     ```
 
-1. Prepare the data according to the [Detailed requirements for training data](###Detailed requirements for training data) section. Of course, you can use the provided methods and scripts from the [DataBaker Recipe](../data/DataBaker) and [LJSpeech Recipe](../data/LJspeech).
+1. Prepare the data according to the [Detailed requirements for training data](#Detailed-requirements-for-training-data) section. Of course, you can use the provided methods and scripts from the [DataBaker Recipe](../../data/DataBaker) and [LJSpeech Recipe](../../data/LJspeech).
 
 2. Next, run the following command to create a directory for training: `python prepare_for_training.py --data_dir <data directory> --exp_dir <experiment directory>`.
 
