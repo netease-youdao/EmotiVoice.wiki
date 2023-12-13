@@ -13,3 +13,5 @@ Welcome to the EmotiVoice wiki!
 * [Need Recommendations and contributions of good Voices (In progress)](https://github.com/netease-youdao/EmotiVoice/wiki/Need-Recommendations-and-contributions-of-good-Voices)
 
 * [EmotiVoice HTTP API](https://github.com/netease-youdao/EmotiVoice/wiki/HTTP-API)
+
+* [Voice Cloning with your personal data](https://github.com/netease-youdao/EmotiVoice/wiki/Voice-Cloning-with-your-personal-data)
