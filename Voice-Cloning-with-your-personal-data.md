@@ -16,7 +16,7 @@ People have different preferences for voices. In response to the community's nee
 
 ### Step-by-Step Training Process:
 
-The best tutorial for Mandarin Chinese is our [DataBaker Recipe](../data/DataBaker), and for English is [LJSpeech Recipe](../data/LJspeech). Below is a summary:
+The best tutorial for Mandarin Chinese is our [DataBaker Recipe](https://github.com/netease-youdao/EmotiVoice/tree/main/data/DataBaker), and for English is [LJSpeech Recipe](https://github.com/netease-youdao/EmotiVoice/tree/main/data/LJspeech). Below is a summary:
 
 
 
@@ -33,7 +33,7 @@ The best tutorial for Mandarin Chinese is our [DataBaker Recipe](../data/DataBak
     pip install -e .[train]
     ```
 
-1. Prepare the data according to the [Detailed requirements for training data](#Detailed-requirements-for-training-data) section. Of course, you can use the provided methods and scripts from the [DataBaker Recipe](../../data/DataBaker) and [LJSpeech Recipe](../../data/LJspeech).
+1. Prepare the data according to the [Detailed requirements for training data](#Detailed-requirements-for-training-data) section. Of course, you can use the provided methods and scripts from the [DataBaker Recipe](https://github.com/netease-youdao/EmotiVoice/tree/main/data/DataBaker) and [LJSpeech Recipe](https://github.com/netease-youdao/EmotiVoice/tree/main/data/LJspeech).
 
 2. Next, run the following command to create a directory for training: `python prepare_for_training.py --data_dir <data directory> --exp_dir <experiment directory>`.
 
