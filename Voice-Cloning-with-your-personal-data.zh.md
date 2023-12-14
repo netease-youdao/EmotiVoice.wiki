@@ -35,7 +35,7 @@
 
 1. 参考 [Detailed requirements for training data](#Detailed-requirements-for-training-data) 进行数据准备，推荐参考示例[DataBaker Recipe](https://github.com/netease-youdao/EmotiVoice/tree/main/data/DataBaker) 和 [LJSpeech Recipe](https://github.com/netease-youdao/EmotiVoice/tree/main/data/LJspeech)中的方法和脚本。
 
-2. 接下来，运行以下命令创建一个用于训练的目录：`python prepare_for_training.py --data_dir <data directory> --exp_dir <experiment directory>`.
+2. 接下来，运行以下命令创建一个用于训练的目录：`python prepare_for_training.py --data_dir <data directory> --exp_dir <experiment directory>`。
 
    替换 `<data directory>` 为准备好的数据目录的实际路径， `<experiment directory>` 为实验目录的期望路径。
 
@@ -43,5 +43,5 @@
 
 4. 在完成一些训练步骤后，选择某个checkpoint，运行以下命令确认效果是否符合预期： `python inference_am_vocoder_exp.py --config_folder exp/DataBaker/config --checkpoint g_00010000 --test_file data/inference/text`。别忘了修改`data/inference/text`中speaker字段的内容。如果结果满意，就可以随意使用了！
 
-5. 如果结果不尽人意，可以继续训练，或者检查你的数据和环境。当然，欢迎在社区讨论，或者提交问题！
+5. 如果结果不尽人意，可以继续训练，或者检查你的数据和环境。当然，欢迎在社区讨论，或者提交issue！
 
