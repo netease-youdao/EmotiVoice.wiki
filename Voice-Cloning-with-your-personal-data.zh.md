@@ -41,7 +41,18 @@
 
 3. 可以根据服务器配置和数据的情况修改 `<experiment directory>/config/config.py` 。完成修改后，通过运行以下命令启动训练过程 `torchrun --nproc_per_node=1 --master_port 8018 train_am_vocoder_joint.py --config_folder <experiment directory>/config --load_pretrained_model True`。这个命令将使用指定的配置文件夹启动训练过程，并加载任何指定的预训练模型）。目前该方法适用于Linux，Windows可能会遇到问题！
 
-4. 在完成一些训练步骤后，选择某个checkpoint，运行以下命令确认效果是否符合预期： `python inference_am_vocoder_exp.py --config_folder exp/DataBaker/config --checkpoint g_00010000 --test_file data/inference/text`。别忘了修改`data/inference/text`中speaker字段的内容。如果结果满意，就可以随意使用了！
+4. 在完成一些训练步骤后，选择某个checkpoint，运行以下命令确认效果是否符合预期： `python inference_am_vocoder_exp.py --config_folder exp/DataBaker/config --checkpoint g_00010000 --test_file data/inference/text`。别忘了修改`data/inference/text`中speaker字段的内容。如果结果满意，就可以随意使用了！我们提供了一个修改版的demo page: `demo_page_databaker.py`来体验用DataBaker克隆后的音色效果。
 
 5. 如果结果不尽人意，可以继续训练，或者检查你的数据和环境。当然，欢迎在社区讨论，或者提交issue！
 
+
+
+### 运行时间的参考信息:
+
+我们提供如下运行时间信息和硬件配置信息，供大家参考：
+
+- Pip包的版本：Python 3.8.18, torch 1.13.1, cuda 11.7
+- GPU卡型号：NVIDIA GeForce RTX 3090, NVIDIA A40
+- 训练耗时：训练一万步，大概需要1-2个小时。
+
+它甚至可以不用GPU显卡，只用CPU来训练。请静候佳音！

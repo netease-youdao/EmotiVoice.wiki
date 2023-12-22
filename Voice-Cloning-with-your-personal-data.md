@@ -43,7 +43,18 @@ The best tutorial for Mandarin Chinese is our [DataBaker Recipe](https://github.
 
 3. You can customize the training settings by modifying the parameters in `<experiment directory>/config/config.py` based on your server and data. Once you have made the necessary changes, initiate the training process by running the following command: `torchrun --nproc_per_node=1 --master_port 8018 train_am_vocoder_joint.py --config_folder <experiment directory>/config --load_pretrained_model True`. This command will start the training process using the specified configuration folder and load any pre-trained models if specified.
 
-4. After several training epochs, select some checkpoints and run the following comand to perform inference to verify if they meet your expectations: `python inference_am_vocoder_exp.py --config_folder exp/DataBaker/config --checkpoint g_00010000 --test_file data/inference/text`. Please be reminded to **modify the speaker name** in data/inference/text`. If the results are satisfactory, you can utilize the new model as desired.
+4. After several training epochs, select some checkpoints and run the following comand to perform inference to verify if they meet your expectations: `python inference_am_vocoder_exp.py --config_folder exp/DataBaker/config --checkpoint g_00010000 --test_file data/inference/text`. Please be reminded to **modify the speaker name** in data/inference/text. If the results are satisfactory, you can utilize the new model as desired. We also provide a modified version of demo page: `demo_page_databaker.py`.
 
 5. If the results are not up to par, you can either wait for further training epochs or review your data and environment. Of course, you can consult with the community or create an issue for assistance.
 
+
+
+### Reference Information for Running Time:
+
+The following information regarding running time and hardware environment is provided for your reference:
+
+- Pip package versions: Python 3.8.18, torch 1.13.1, cuda 11.7
+- GPU card type: NVIDIA GeForce RTX 3090, NVIDIA A40
+- Training time: Approximately 1 to 2 hours are required to train for 10,000 steps.
+
+It is even capable of training without the use of Nvidia's GPU card! Just be patient and wait for a while.
