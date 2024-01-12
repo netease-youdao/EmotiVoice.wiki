@@ -3,7 +3,7 @@
 - Speaker info is mainly from [LibriTTS](https://www.openslr.org/60/) and [HiFiTTS](https://www.openslr.org/109/) dataset.
 
 - You are welcome to contribute the description of voices. Recommended IDs (Thanks to @ifoolyou):
-  - Males: 9000
+  - Males: 9000/984/985
 
   - Females: 65/92/102/225/1088/1093
 
